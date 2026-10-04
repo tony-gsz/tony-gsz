@@ -55,7 +55,7 @@ I'm especially interested in building systems that sit at the intersection of:
 
 ## Featured Work
 
-### 🏆 Viva — 1st Place, 2026 FEIT Hackathon Festival，Team Flying Chinese
+### 🏆 [Viva](https://github.com/Hackathon-2026-Flying-Chinese/hackathon-2026) — 1st Place, 2026 FEIT Hackathon Festival，Team Flying Chinese
 
 A tool that helps companies grow junior engineers who code with AI, built for Airwallex's **"Getting good"** challenge as team Flying Chinese.  
 Before AI-assisted code merges, the junior explains it in a **3-minute defense**. A **trust score** lightens future checks, so seniors only review the real gaps.  
