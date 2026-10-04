@@ -55,6 +55,12 @@ I'm especially interested in building systems that sit at the intersection of:
 
 ## Featured Work
 
+### 🏆 Viva — 1st Place, 2026 FEIT Hackathon Festival，Team Flying Chinese
+
+A tool that helps companies grow junior engineers who code with AI, built for Airwallex's **"Getting good"** challenge as team Flying Chinese.  
+Before AI-assisted code merges, the junior explains it in a **3-minute defense**. A **trust score** lightens future checks, so seniors only review the real gaps.  
+My role: **led the pitch** and **built the web pitch deck and demo front-end** (React + Python backend).
+
 ### 🔹 TinyDOOR System Architecture *(Sanitized Case Study)*
 A public architecture-focused portfolio repo based on my work on TinyDOOR — an AI-enabled storytelling platform.  
 Focus: **backend workflows, cloud infrastructure, request lifecycle design, and async AI product orchestration**.
