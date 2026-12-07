@@ -63,7 +63,9 @@ My part was the AI image generation.
 - I put the model behind one provider interface. Timeout, policy block and provider error come back as different results. Later the team added a hosted model behind the same interface.
 - I tested a free local model (SD-Turbo) before the team relied on it. It was fast, about 100 ms per image on a GPU. But none of the 5 test images was usable for teaching. This showed that the expert review step is needed.
 
-The repo is a private university repo, so I can't link the code.
+The team repo is a private university repo, so I can't link the code.
+
+What I can show: [visualed-image-generation](https://github.com/tony-gsz/visualed-image-generation). It has screenshots of the generation page and the five images from my SD-Turbo test.
 
 ### Custom gesture control in mixed reality (2024)
 
