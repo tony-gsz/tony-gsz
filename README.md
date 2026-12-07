@@ -51,7 +51,7 @@ We built Viva for the Airwallex problem statement, in a team of 5. Before AI-ass
 
 My part: I led the pitch and I built the demo web app. The demo is plain HTML, CSS and JavaScript. The backend is simulated in the browser.
 
-What I can show: [the team repo](https://github.com/Hackathon-2026-Flying-Chinese/hackathon-2026). My code is in `frontend/`.
+What I can show: [the live demo](https://tony-gsz.github.io/viva-demo/) and [its code](https://github.com/tony-gsz/viva-demo). The team repo is [here](https://github.com/Hackathon-2026-Flying-Chinese/hackathon-2026).
 
 ### VisualEd, AI teaching image platform (Aug 2026 – Oct 2026)
 
@@ -67,7 +67,9 @@ The repo is a private university repo, so I can't link the code.
 
 ### Custom gesture control in mixed reality (2024)
 
-This was my final year research project at the University of Auckland. I built a gesture recognition system for smart-home control with Unity (C#) and the Meta XR SDK. It recognised the custom gestures more than 95% of the time.
+This was my final year research project at the University of Auckland. We built a gesture recognition system for smart-home control with Unity (C#) and the Meta XR SDK. You record your own gestures and use them to control devices like lamps and heaters. We were a team of two. My partner wrote most of the recognition code and I built the app side: the MR interface and the mapping from gestures to devices. In our tests the custom gestures were recognised about 95% of the time.
+
+What I can show: [mr-gesture-control](https://github.com/tony-gsz/mr-gesture-control). It has the demo video, my final report and my Unity scripts.
 
 ## Other things here
 
