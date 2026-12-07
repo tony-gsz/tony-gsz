@@ -67,9 +67,20 @@ The team repo is a private university repo, so I can't link the code.
 
 What I can show: [visualed-image-generation](https://github.com/tony-gsz/visualed-image-generation). It has screenshots of the generation page and the five images from my SD-Turbo test.
 
+### House price from one photo (Oct 2026)
+
+This was the final project for Computer Vision (COMP90086), in a team of two. We predict the sale price of a house from one photo of its outside.
+
+- I fine-tuned a ResNet-50 and tuned it one change at a time.
+- Then I tried frozen embeddings from 13 CLIP-style encoders. This was much better than the fine-tuned ResNet.
+- The final model stacks SVRs on the best encoders. Its validation MSE is 67% lower than predicting the mean price.
+- The model still predicts expensive houses far too low. I looked at why with error tables and occlusion maps.
+
+What I can show: [house-price-from-photo](https://github.com/tony-gsz/house-price-from-photo). It has the results and the figures.
+
 ### Custom gesture control in mixed reality (2024)
 
-This was my final year research project at the University of Auckland. We built a gesture recognition system for smart-home control with Unity (C#) and the Meta XR SDK. You record your own gestures and use them to control devices like lamps and heaters. We were a team of two. My partner wrote most of the recognition code and I built the app side: the MR interface and the mapping from gestures to devices. In our tests the custom gestures were recognised about 95% of the time.
+This was my final year research project at the University of Auckland. We built a gesture recognition system for smart-home control with Unity (C#) and the Meta XR SDK. You record your own gestures and use them to control devices like lamps and heaters. We were a team of two. We built the recognition together, and I also built the app side: the MR interface and the mapping from gestures to devices. In our tests the custom gestures were recognised about 95% of the time.
 
 What I can show: [mr-gesture-control](https://github.com/tony-gsz/mr-gesture-control). It has the demo video, my final report and my Unity scripts.
 
