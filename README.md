@@ -1,116 +1,85 @@
-<h1 align="center">Hi, I'm Shize Gao, you can call me Tony! </h1>
+# Hi, I'm Shize Gao. You can call me Tony.
 
-<p align="center">
-  <b>Software Engineering Student @ University of Melbourne</b><br/>
-  Backend • AWS • Cloud Infrastructure • Full-Stack Systems • AI Pipelines / MLOps
-</p>
+I am a Master of Software Engineering student at the University of Melbourne. I also work part-time as a software engineer at Door Global, an AI startup in Melbourne.
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/shizegao/">LinkedIn</a> •
-  <a href="mailto:tonygao022@gmail.com">Email</a>
-</p>
+I finish my degree in November 2027 and I am looking for a 2028 graduate software engineering role. I am a New Zealand citizen with full working rights in Australia.
 
----
+[LinkedIn](https://www.linkedin.com/in/shizegao/) · [Email](mailto:tonygao022@gmail.com)
 
-## About Me
+## About this GitHub
 
-I'm a software engineering student at the **University of Melbourne** with hands-on startup experience building **backend systems, cloud infrastructure, and full-stack product workflows**.
+Most of the code I write is private. It belongs to my company or to a university team repo. So this page lists every project on my resume and says what I built. Where I can show something real, I link it.
 
-Most recently, I worked on **TinyDOOR** at **DOOR Global**, contributing across **backend architecture, Django services, AWS infrastructure, API integration, and end-to-end product delivery** for an AI-enabled storytelling platform.
+## Work
 
-I'm especially interested in building systems that sit at the intersection of:
+### DOORWAYS, Door Global (Mar 2026 – now)
 
-- **Backend engineering**
-- **Cloud-native application workflows**
-- **AI product pipelines**
-- **Full-stack delivery**
-- **Production-oriented MLOps / AI systems**
+DOORWAYS is an invite-only AI generation web app. I built and launched it.
 
----
+- It runs on Cognito, Lambda, S3 + CloudFront and on-demand SageMaker GPU endpoints. The GPU only runs when someone is using it, so the idle cost is $0.
+- I built the data and ML pipeline behind it on AWS. It goes from data in S3 to data preparation, SageMaker training and serving.
+- I trained and compared 5 candidate generative models with the same data, settings and seeds.
+- I found that the random seed changed the scores more than the model did. So I took back the conclusions that depended on it and wrote a fixed evaluation spec.
+- I fixed a production bug where the GPU auto-shutdown deleted endpoints while people were still using them.
 
-## Current Focus
+The code is private and the app is invite-only, so there is no public demo.
 
-- Building stronger foundations in **backend + cloud architecture**
-- Moving from **full-stack product work** toward **AI pipelines / MLOps**
-- Turning private startup experience into **public engineering portfolio demos**
-- Creating production-minded systems instead of just prototype projects
+### TinyDOOR, Door Global (Nov 2025 – Feb 2026)
 
----
+TinyDOOR is an AI app that makes a personalised 10-page storybook for a child. I was the backend and pipeline lead in a team of 3 interns. The MVP went live.
 
-## Tech Stack
+- I rebuilt the old MVP backend as a Django service on Elastic Beanstalk with PostgreSQL and Cognito login.
+- I helped design the async generation pipeline. It uses S3 events and 6 Lambda functions.
+- I designed the timeout recovery. When a Lambda runs out of time, the next run reads what is already in S3 and skips the finished pages.
 
-### Languages
-`Python` `TypeScript` `JavaScript` `SQL` `Java` `C` `C++`
+What I can show: [tinydoor-system-architecture](https://github.com/tony-gsz/tinydoor-system-architecture). It is a write-up of the architecture with diagrams. It has no company code.
 
-### Frameworks & Tools
-`Django` `React` `Node.js` `REST APIs` `Git` `GitHub` `Docker` `PostgreSQL`
+### Smart Parking Technology, Auckland (Feb 2022 – Nov 2022)
 
-### Cloud / Infra
-`AWS` `S3` `Lambda` `Elastic Beanstalk` `RDS` `Cognito` `Amplify` `CloudFront`
+I was a research and development intern.
 
-### AI / Data
-`PyTorch` `TensorFlow` `Keras` `NumPy` `Pandas` `SpaCy`
+- I built a React simulator that moves vehicle plates around to test the parking cameras.
+- I built a Node.js decoder for the radio signals from the IoT parking sensors.
 
----
+The code belongs to the company.
 
-## Featured Work
+## Projects
 
-### 🏆 [Viva](https://github.com/Hackathon-2026-Flying-Chinese/hackathon-2026) — 1st Place, 2026 FEIT Hackathon Festival，Team Flying Chinese
+### Viva, 1st place at the 2026 FEIT Hackathon (Oct 2026)
 
-A tool that helps companies grow junior engineers who code with AI, built for Airwallex's **"Getting good"** challenge as team Flying Chinese.  
-Before AI-assisted code merges, the junior explains it in a **3-minute defense**. A **trust score** lightens future checks, so seniors only review the real gaps.  
-My role: **led the pitch** and **built the web pitch deck and demo front-end** (React + Python backend).
+We built Viva for the Airwallex problem statement, in a team of 5. Before AI-assisted code is merged, the junior engineer explains it in a 3-minute defense. The idea is that AI can write the code but the engineer still has to understand it.
 
-### 🔹 TinyDOOR System Architecture *(Sanitized Case Study)*
-A public architecture-focused portfolio repo based on my work on TinyDOOR — an AI-enabled storytelling platform.  
-Focus: **backend workflows, cloud infrastructure, request lifecycle design, and async AI product orchestration**.
+My part: I led the pitch and I built the demo web app. The demo is plain HTML, CSS and JavaScript. The backend is simulated in the browser.
 
-### 🔹 Async AI Request Pipeline Demo
-A minimal public backend demo that simulates a common AI product pattern:  
-**create request → async processing → status polling → result delivery**.
+What I can show: [the team repo](https://github.com/Hackathon-2026-Flying-Chinese/hackathon-2026). My code is in `frontend/`.
 
-### 🔹 S3 Presigned Upload Demo
-A cloud pattern demo showing how to support **secure direct client uploads** using **AWS S3 presigned URLs**, similar to real media-heavy product workflows.
+### VisualEd, AI teaching image platform (Aug 2026 – Oct 2026)
 
-### 🔹 Mixed Reality Gesture Control
-A technical project focused on **gesture recognition, real-time interaction systems, and smart-home control** in mixed reality using Unity and Meta XR tools.
+VisualEd is a web app where university staff and students can find teaching images or generate new ones with AI. A subject expert checks every new image before it is shared. We built it for a University of Melbourne client in a team of 6.
 
-### 🔹 IoT Infant Scale (Firmware Team Lead)
-A systems project combining **embedded development, secure device communication, and team coordination** in a large-scale engineering capstone.
+My part was the AI image generation.
 
----
+- I built the generation feature with FastAPI, React and PostgreSQL.
+- I put the model behind one provider interface. Timeout, policy block and provider error come back as different results. Later the team added a hosted model behind the same interface.
+- I tested a free local model (SD-Turbo) before the team relied on it. It was fast, about 100 ms per image on a GPU. But none of the 5 test images was usable for teaching. This showed that the expert review step is needed.
 
-## What I Want to Build
+The repo is a private university repo, so I can't link the code.
 
-I'm most excited by roles and projects involving:
+### Custom gesture control in mixed reality (2024)
 
-- **Backend Engineering**
-- **Cloud Infrastructure**
-- **Full-Stack Product Systems**
-- **AI Tooling / AI Product Engineering**
-- **AI Pipelines / MLOps**
-- **Production AI Workflows**
+This was my final year research project at the University of Auckland. I built a gesture recognition system for smart-home control with Unity (C#) and the Meta XR SDK. It recognised the custom gestures more than 95% of the time.
 
----
+## Other things here
 
-## Portfolio Direction
+- [Regex-Pattern-Operation](https://github.com/tony-gsz/Regex-Pattern-Operation): a small Django + Next.js app. You upload a CSV, describe a pattern in plain English, and an LLM suggests the regex. There is a demo video in the repo.
 
-Most production work I've contributed to is private, so this GitHub is intentionally focused on:
+## Tech I use
 
-- **Sanitized architecture case studies**
-- **Public mini-demos of real engineering patterns**
-- **Backend / cloud / async workflow examples**
-- **Project writeups that reflect production thinking**
+- **Languages:** Python, TypeScript/JavaScript, Java, C/C++
+- **Frameworks and cloud:** Django, FastAPI, React, Next.js, Node.js, AWS (Elastic Beanstalk, Lambda, S3, RDS, Amplify, Cognito, EC2, CloudFront, SageMaker)
+- **AI and data:** PyTorch, TensorFlow/Keras, Hugging Face, LoRA fine-tuning, model evaluation, PostgreSQL, MySQL, DynamoDB
+- **Tools:** Git, Docker, Claude Code
 
----
+I use AI coding tools every day. I test what they give me before I trust it.
 
-## Open To
-
-I'm currently open to:
-
-- **Software Engineering Internships**
-- **Backend / Full-Stack Internships**
-- **Cloud / Platform Engineering Internships**
-- **AI Systems / AI Product / MLOps-adjacent opportunities**
-
-📍 Based in **Melbourne, Australia**
+📍 Melbourne, Australia
